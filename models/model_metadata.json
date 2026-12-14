@@ -1,0 +1,18 @@
+{
+  "project": "iris-classifier",
+  "model_type": "logistic_regression",
+  "use_scaler": true,
+  "feature_columns": [
+    "sepalLength",
+    "sepalWidth",
+    "petalLength",
+    "petalWidth"
+  ],
+  "target_column": "species",
+  "classes": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "train_samples": 127
+}
